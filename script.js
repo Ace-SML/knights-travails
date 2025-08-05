@@ -51,4 +51,4 @@ function printPath(path) {
   path.forEach(pos => console.log(pos));
 }
 
-knightMoves([0, 0], [7, 7]);
+knightMoves([0, 1], [7, 7]);
