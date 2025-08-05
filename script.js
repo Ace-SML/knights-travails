@@ -50,3 +50,5 @@ function printPath(path) {
   console.log(`You made it in ${path.length - 1} moves! Here's your path:`);
   path.forEach(pos => console.log(pos));
 }
+
+knightMoves([0, 0], [7, 7]);
